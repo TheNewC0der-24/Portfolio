@@ -322,6 +322,10 @@
     transform: translateY(4px);
 }
 
+.footer-bottom__built-with span:nth-child(5) {
+    color: #E91E63;
+}
+
 .footer-bottom__built-with svg {
     width: 24px;
     height: 24px;

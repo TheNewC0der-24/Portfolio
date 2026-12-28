@@ -33,9 +33,9 @@ const Footer = () => {
         <footer className="site-footer">
             <div className="footer-main">
                 <div className="footer-brand">
-                    <Link to="/" className="footer-brand__logo">
+                    <div className="footer-brand__logo">
                         BK
-                    </Link>
+                    </div>
 
                     <p>
                         Software Engineer building scalable applications,
@@ -47,7 +47,6 @@ const Footer = () => {
                         <FiArrowUpRight />
                     </Link>
                 </div>
-
 
                 <div className="footer-column">
                     <span className="footer-column__title">
@@ -184,6 +183,8 @@ const Footer = () => {
                         <span>Built with</span>
                         <span className="react-icon"><FaReact /></span>
                         <strong>React</strong>
+                        <span>and</span>
+                        <span>Love ❤️</span>
                     </span>
                 </div>
 

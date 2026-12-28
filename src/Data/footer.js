@@ -23,6 +23,11 @@ export const primaryNavigation = [
         href: "https://cynophilist.hashnode.dev/",
         external: true,
     },
+    {
+        label: "Legacy Portfolio",
+        href: "https://bhavya-khurana.netlify.app/",
+        external: true,
+    },
 ];
 
 export const exploreNavigation = [
