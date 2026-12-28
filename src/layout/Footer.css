@@ -318,11 +318,18 @@
     font-size: 12px;
 }
 
+.footer-bottom__built-with span:nth-child(2) {
+    transform: translateY(4px);
+}
+
+.footer-bottom__built-with span:nth-child(5) {
+    color: #E91E63;
+}
+
 .footer-bottom__built-with svg {
     width: 24px;
     height: 24px;
     color: var(--color-light-accent);
-    transform: translateY(-1px);
     animation: spin 2s linear infinite;
 }
 
